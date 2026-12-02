@@ -5,16 +5,16 @@
 <p align="center">
   <img src="assets/user-flow.png" width="100%" alt="SSabway 사용자 흐름 7단계">
 </p>
-<p align="center"><sub>사용자 흐름 — 언어 선택 → 표지판 촬영(AI 인식) → 목적지 설정 → 안내 정보 확인(이동 수단) → 역 내부 경로 → 실시간 단계별 안내 → 도착 완료</sub></p>
+<p align="center"><sub>사용자 흐름: 언어 선택 → 표지판 촬영(AI 인식) → 목적지 설정 → 안내 정보 확인(이동 수단) → 역 내부 경로 → 실시간 단계별 안내 → 도착 완료</sub></p>
 
 제가 맡은 부분을 구현 과정까지 풀어 쓴 글은 [PORTFOLIO.md](PORTFOLIO.md)에 있습니다.
 
 ## 1. Project Overview
 
-- 프로젝트명: SSabway — AI 표지판 인식 기반 지하철 실내 길안내·화상 상담 서비스
+- 프로젝트명: SSabway: AI 표지판 인식 기반 지하철 실내 길안내·화상 상담 서비스
 - 개발 기간: 2026.07.06 ~ 2026.08.14 (삼성청년SW·AI아카데미 프로젝트)
 - 팀 구성: 6명 (프론트엔드 2 · 백엔드 3 · AI 1)
-- 담당 역할: 프론트엔드(2명 중 1명) — 관리자 앱 전담, 사용자 앱 인증·화상 상담 화면, 지도 통합
+- 담당 역할: 프론트엔드(2명 중 1명): 관리자 앱 전담, 사용자 앱 인증·화상 상담 화면, 지도 통합
 - GitHub: https://github.com/luster-woo/SSabway
 - 기술 스택
   - Frontend (담당): React 19 · TypeScript · Vite · TailwindCSS v4 · Zustand · TanStack Query · React Router v7 · OpenVidu(WebRTC) · i18next · Google Maps JavaScript API · MSW
@@ -78,8 +78,8 @@ frontend/src
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_SSabway/thumb-admin-consult.png" width="420" alt="관리자 화상 상담"><br><sub><b>화상 상담</b> — 얼굴 자동 모자이크 · 실시간 번역 자막 · 상담 정보 조회 · 블랙리스트 등록</sub></td>
-<td width="50%" valign="top"><img src="assets/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_SSabway/thumb-admin-dashboard.png" width="420" alt="관리자 대시보드"><br><sub><b>상담 대기열 · 민원 기록</b> — 기간·이메일 검색 · 원본 기록 조회 · 블랙리스트 관리</sub></td>
+<td width="50%" valign="top"><img src="assets/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_SSabway/thumb-admin-consult.png" width="420" alt="관리자 화상 상담"><br><sub><b>화상 상담</b>: 얼굴 자동 모자이크 · 실시간 번역 자막 · 상담 정보 조회 · 블랙리스트 등록</sub></td>
+<td width="50%" valign="top"><img src="assets/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_SSabway/thumb-admin-dashboard.png" width="420" alt="관리자 대시보드"><br><sub><b>상담 대기열 · 민원 기록</b>: 기간·이메일 검색 · 원본 기록 조회 · 블랙리스트 관리</sub></td>
 </tr>
 </table>
 
